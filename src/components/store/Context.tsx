@@ -1,21 +1,22 @@
 import { createContext } from "react";
 
-type Player = {
-	id: number;
+export type Player = {
+	id: string;
 	name: string;
 	totalScore: number;
 };
 
-interface playerContext {
+export interface playerContext {
 	players: Player[];
 	activePlayerIndex: 0 | 1;
+	randomNumber: number;
 	currentScore: number;
 	gameOver: boolean;
-	winnerId: number | null;
+	winnerId: string | null;
 
 	roll: () => void;
 	hold: () => void;
-	restart: () => void;
+	reset: () => void;
 }
 
 export const GameContext = createContext<playerContext | undefined>(undefined);

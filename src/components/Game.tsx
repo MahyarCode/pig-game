@@ -12,10 +12,10 @@ const Game: React.FC = () => {
 						className={`relative grid grid-cols-2 h-full w-full font-nunito rounded-2xl`}
 					>
 						<GameContextProvider>
-							<Player />
-							<Player />
+							<Player playerId="p1" />
+							<Buttons />
+							<Player playerId="p2" />
 						</GameContextProvider>
-						<Buttons />
 					</div>
 				</div>
 			</div>
